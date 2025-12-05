@@ -1,14 +1,9 @@
 # setstate_provider_skl
 
-SETSTATE_PROVIDER_SKL
-
-## Getting Started
-
 # 🛒 Shopping Cart & Authentication App
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue.svg)
 ![Dart](https://img.shields.io/badge/Dart-3.0+-blue.svg)
-![License](https://img.shields.io/badge/License-Academic-green.svg)
 
 **Latihan Tugas - Mobile Programming**  
 Implementasi setState(tidak kalkulator), Provider, dan Shopping Cart Management
@@ -28,7 +23,7 @@ Implementasi setState(tidak kalkulator), Provider, dan Shopping Cart Management
 
 ---
 
-## 🎯 Deskripsi Project
+## Deskripsi Project
 
 Aplikasi e-commerce lengkap dengan fitur:
 - ✅ **Authentication (Login Simulation)**
@@ -150,7 +145,7 @@ class AppState {
 ```
 ---
 
-## 📦 Widget yang Digunakan
+## Widget yang Digunakan
 
 ### **Authentication & State Management (25 Widgets):**
 
@@ -206,7 +201,7 @@ class AppState {
 
 ---
 
-## 🎨 State Management Implementation
+## State Management Implementation
 
 ### **Simple State Management:**
 
